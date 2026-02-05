@@ -10,7 +10,7 @@
         "img": "gulp img"
     },
     "dependencies": {
-        "npm": "^6.11.3",
+        "npm": "^11.9.0",
         "npm-check-updates": "^3.1.23"
     },
     "devDependencies": {
